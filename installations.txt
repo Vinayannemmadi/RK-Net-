@@ -1,0 +1,11 @@
+pip install opencv-python==4.8.1.78
+python -m pip install "numpy<2.0"
+python -m pip install tensorflow-macos tensorflow-metal
+
+Python 3.11
+TensorFlow 2.16
+NumPy 1.26.4
+OpenCV 4.13
+Scikit-learn 1.8
+Matplotlib 3.10
+Pandas 3.0
